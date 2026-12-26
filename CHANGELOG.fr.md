@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7c17312aa02d75195689f74f23b9dbf14ae49ffb17815f91f89f6710e9ce2287 -->
+<!-- phil-dev source-sha256=ca48ccf551e6970a4a6092b46427da4a45f0abc9c9bc44866a002072dd5c0cdb -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,18 @@ Tous les changements notables de `tilttek/character-sheet` seront consignés dan
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-26
+
+### Modifié
+
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
