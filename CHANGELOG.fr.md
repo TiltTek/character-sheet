@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ca48ccf551e6970a4a6092b46427da4a45f0abc9c9bc44866a002072dd5c0cdb -->
+<!-- phil-dev source-sha256=0ee8a938f1223a8ebf5cebe4ce29bc4380c19927c4743c61732843bc37310ad1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `tilttek/character-sheet` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2027-01-01
+
+### Corrigé
+
+- Un attribut dont la clé est faite de chiffres seulement, comme `1`, est gardé sous sa clé : créer une feuille de son
+  système levait une `TypeError`, et en changer ou en calculer une perdait la clé.
+
+### Modifié
+
+- La documentation montre les classes qui relient une feuille à `tilttek/conditions`, à `tilttek/inventory` et à
+  `tilttek/random-character`, au lieu du même travail fait à la main.
 
 ## 0.1.2-alpha - 2026-12-26
 
